@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380" role="img" aria-label="Recall at the fixed threshold">
+<rect width="760" height="380" fill="#ffffff"/>
+<text x="64" y="24" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#191919">Recall at the fixed threshold</text>
+<line x1="64.0" y1="48" x2="86.0" y2="48" stroke="#257de0" stroke-width="2" stroke-linecap="round"/>
+<circle cx="75.0" cy="48.0" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="94.0" y="52" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#191919">Trained once</text>
+<line x1="197.2" y1="48" x2="219.2" y2="48" stroke="#f47230" stroke-width="2" stroke-linecap="round"/>
+<rect x="204.2" y="44.0" width="8" height="8" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="227.2" y="52" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#191919">Retrained each period</text>
+<line x1="389.8" y1="48" x2="411.8" y2="48" stroke="#00b894" stroke-width="2" stroke-linecap="round"/>
+<polygon points="400.8,42.5 395.8,52.0 405.8,52.0" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<text x="419.8" y="52" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#191919">Largest amounts first (no model)</text>
+<line x1="64" y1="332.0" x2="736" y2="332.0" stroke="#e6e6e6" stroke-width="1"/>
+<text x="56" y="336.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" text-anchor="end" fill="#666666">0%</text>
+<line x1="64" y1="272.0" x2="736" y2="272.0" stroke="#e6e6e6" stroke-width="1"/>
+<text x="56" y="276.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" text-anchor="end" fill="#666666">25%</text>
+<line x1="64" y1="212.0" x2="736" y2="212.0" stroke="#e6e6e6" stroke-width="1"/>
+<text x="56" y="216.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" text-anchor="end" fill="#666666">50%</text>
+<line x1="64" y1="152.0" x2="736" y2="152.0" stroke="#e6e6e6" stroke-width="1"/>
+<text x="56" y="156.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" text-anchor="end" fill="#666666">75%</text>
+<line x1="64" y1="92.0" x2="736" y2="92.0" stroke="#e6e6e6" stroke-width="1"/>
+<text x="56" y="96.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" text-anchor="end" fill="#666666">100%</text>
+<text x="64" y="82" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#666666">Share of known positives alerted</text>
+<text x="92.0" y="352" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#666666">2024-01</text>
+<text x="148.0" y="352" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#666666">2024-02</text>
+<text x="204.0" y="352" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#666666">2024-03</text>
+<text x="260.0" y="352" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#666666">2024-04</text>
+<text x="316.0" y="352" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#666666">2024-05</text>
+<text x="372.0" y="352" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#666666">2024-06</text>
+<text x="428.0" y="352" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#666666">2024-07</text>
+<text x="484.0" y="352" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#666666">2024-08</text>
+<text x="540.0" y="352" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#666666">2024-09</text>
+<text x="596.0" y="352" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#666666">2024-10</text>
+<text x="652.0" y="352" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#666666">2024-11</text>
+<text x="708.0" y="352" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#666666">2024-12</text>
+<polyline points="92.0,232.0 148.0,137.7 204.0,246.8 260.0,254.6 316.0,174.8 372.0,172.0 428.0,236.0 484.0,204.5 540.0,249.5 596.0,220.8" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="92.0" cy="232.0" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="148.0" cy="137.7" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="204.0" cy="246.8" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="260.0" cy="254.6" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="316.0" cy="174.8" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="372.0" cy="172.0" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="428.0" cy="236.0" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="484.0" cy="204.5" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="540.0" cy="249.5" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle cx="596.0" cy="220.8" r="4.5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<polyline points="92.0,232.0 148.0,137.7 204.0,246.8 260.0,262.3 316.0,232.7 372.0,154.2 428.0,252.0 484.0,219.5 540.0,204.5 596.0,203.2" fill="none" stroke="#f47230" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="88.0" y="228.0" width="8" height="8" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<rect x="144.0" y="133.7" width="8" height="8" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<rect x="200.0" y="242.8" width="8" height="8" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<rect x="256.0" y="258.3" width="8" height="8" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<rect x="312.0" y="228.7" width="8" height="8" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<rect x="368.0" y="150.2" width="8" height="8" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<rect x="424.0" y="248.0" width="8" height="8" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<rect x="480.0" y="215.5" width="8" height="8" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<rect x="536.0" y="200.5" width="8" height="8" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<rect x="592.0" y="199.2" width="8" height="8" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<polyline points="92.0,272.0 148.0,297.7 204.0,308.8 260.0,316.5 316.0,315.4 372.0,296.4 428.0,316.0 484.0,324.5 540.0,309.5 596.0,320.3" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="92.0,266.5 87.0,276.0 97.0,276.0" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<polygon points="148.0,292.2 143.0,301.7 153.0,301.7" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<polygon points="204.0,303.3 199.0,312.8 209.0,312.8" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<polygon points="260.0,311.0 255.0,320.5 265.0,320.5" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<polygon points="316.0,309.9 311.0,319.4 321.0,319.4" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<polygon points="372.0,290.9 367.0,300.4 377.0,300.4" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<polygon points="428.0,310.5 423.0,320.0 433.0,320.0" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<polygon points="484.0,319.0 479.0,328.5 489.0,328.5" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<polygon points="540.0,304.0 535.0,313.5 545.0,313.5" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+<polygon points="596.0,314.8 591.0,324.3 601.0,324.3" fill="#00b894" stroke="#ffffff" stroke-width="2"/>
+</svg>

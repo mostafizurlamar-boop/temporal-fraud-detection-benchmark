@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "temporal-fraud-detection-benchmark"
+dynamic = ["version"]
+description = "Train a baseline fraud-screening model on older transactions and measure how it holds up on later ones."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Public Payment Integrity Toolkit contributors" }]
+keywords = ["fraud detection", "benchmark", "concept drift", "payment integrity", "synthetic data"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = [
+    "numpy>=1.24",
+    "pandas>=2.0",
+    "scikit-learn>=1.3",
+    "scipy>=1.10",
+]
+
+[project.urls]
+Repository = "https://github.com/mostafizurlamar-boop/temporal-fraud-detection-benchmark"
+"Parent project" = "https://github.com/mostafizurlamar-boop/public-payment-integrity-toolkit"
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+tfdbench = "tfdbench.cli:main"
+
+[tool.setuptools.dynamic]
+version = { attr = "tfdbench.__version__" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
